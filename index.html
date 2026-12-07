@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Modelos de site para estúdio de tatuagem · Cauã Diniz</title>
+	<meta name="description" content="Três esboços do que o site de um estúdio de tatuagem pode ser. Teste por 30 dias sem custo.">
+	<meta property="og:title" content="Modelos de site para estúdio de tatuagem">
+	<meta property="og:description" content="Três esboços do que o site do seu estúdio pode ser.">
+	<meta name="robots" content="noindex">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=UnifrakturMaguntia&family=Cormorant+Garamond:ital,wght@0,300;1,300&family=Anton&display=swap" rel="stylesheet">
+	<style>
+		/* A página que o estúdio recebe no WhatsApp: cada modelo aparece nas próprias cores,
+		   com o site rodando de verdade no computador e no celular. */
+		:root { --ink: #151413; --paper: #f2efe9; }
+		* { box-sizing: border-box; margin: 0; padding: 0; min-width: 0; }
+		body { font-family: Archivo, system-ui, sans-serif; color: var(--ink); background: var(--ink); line-height: 1.5; font-size: 17px; overflow-x: clip; }
+		a { color: inherit; }
+		.wrap { width: min(1240px, 100% - 40px); margin-inline: auto; }
+
+		/* abertura */
+		.top { color: var(--paper); padding-block: 28px 64px; }
+		.top .by { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 15px; color: #a9a39a; border-bottom: 1px solid #34312d; padding-bottom: 16px; }
+		.top h1 { font-weight: 800; font-size: clamp(40px, 6.4vw, 84px); line-height: 1; letter-spacing: -.02em; margin-top: 56px; max-width: 15ch; text-wrap: balance; }
+		.top .lead { display: grid; grid-template-columns: 1.3fr 1fr; gap: 48px; margin-top: 36px; align-items: start; }
+		.top p { color: #cfc9bf; font-size: 19px; max-width: 560px; }
+		.top ul { list-style: none; border-top: 1px solid #34312d; }
+		.top li { padding: 12px 0; border-bottom: 1px solid #34312d; display: flex; justify-content: space-between; gap: 16px; font-size: 16px; }
+		.top li b { font-weight: 600; color: var(--paper); }
+		.top li span { color: #a9a39a; text-align: right; }
+
+		/* cada modelo é uma faixa com as cores dele */
+		.model { padding-block: clamp(56px, 8vw, 104px); }
+		.model .wrap { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 56px; align-items: center; }
+		.shots { position: relative; padding-bottom: 40px; }
+		.screen { border-radius: 10px; overflow: hidden; box-shadow: 0 30px 60px -20px rgba(0,0,0,.45); background: #fff; }
+		.screen .bar { height: 30px; background: #e6e3dd; display: flex; align-items: center; gap: 6px; padding: 0 12px; }
+		.screen .bar i { width: 10px; height: 10px; border-radius: 50%; background: #c9c4bb; }
+		.view { position: relative; overflow: hidden; }
+		.view iframe { position: absolute; top: 0; left: 0; border: 0; transform-origin: 0 0; pointer-events: none; }
+		.desk .view { aspect-ratio: 16 / 10; }
+		.phone { position: absolute; right: -24px; bottom: 0; width: 23%; min-width: 120px; border: 6px solid #111; border-radius: 26px; overflow: hidden; box-shadow: 0 24px 48px -12px rgba(0,0,0,.55); background: #111; }
+		.phone .view { aspect-ratio: 390 / 800; border-radius: 20px; }
+		.info h2 { line-height: 1; margin-bottom: 18px; }
+		.info .kind { font-weight: 600; font-size: 15px; margin-bottom: 14px; }
+		.info p { font-size: 17px; }
+		.info dl { margin: 24px 0 30px; border-top: 1px solid currentColor; }
+		.info dl div { display: grid; grid-template-columns: 110px 1fr; gap: 12px; padding: 10px 0; border-bottom: 1px solid currentColor; font-size: 15px; }
+		.info dt { font-weight: 600; }
+		.open { display: inline-block; font-weight: 600; text-decoration: none; padding: 14px 22px; transition: transform .2s; }
+		.open:hover { transform: translateY(-2px); }
+
+		.m1 { background: #ece2cc; color: #1b1712; }
+		.m1 h2 { font-family: UnifrakturMaguntia, serif; font-weight: 400; font-size: clamp(54px, 6vw, 80px); }
+		.m1 h2 em { font-style: normal; color: #a8241b; }
+		.m1 .kind { color: #a8241b; }
+		.m1 dl, .m1 dl div { border-color: rgba(27,23,18,.35); }
+		.m1 .open { background: #1b1712; color: #ece2cc; }
+
+		.m2 { background: #f3efe8; color: #24211d; }
+		.m2 h2 { font-family: "Cormorant Garamond", serif; font-weight: 300; font-size: clamp(54px, 6vw, 80px); }
+		.m2 h2 i { color: #8e5a45; }
+		.m2 .kind { color: #8e5a45; }
+		.m2 dl, .m2 dl div { border-color: #d8d1c5; }
+		.m2 .open { border: 1px solid #24211d; }
+		.m2 .open:hover { background: #24211d; color: #f3efe8; }
+
+		.m3 { background: #f1efe8 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.4' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .22 -.05'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23g)'/%3E%3C/svg%3E"); color: #111; }
+		.m3 h2 { font-family: Anton, Impact, sans-serif; font-weight: 400; text-transform: uppercase; font-size: clamp(54px, 6vw, 84px); }
+		.m3 h2 span { background: #ff2e88; padding: 0 .08em; display: inline-block; transform: rotate(-2deg); }
+		.m3 .kind { text-transform: uppercase; letter-spacing: .03em; }
+		.m3 dl, .m3 dl div { border-color: #111; }
+		.m3 .open { background: #ff2e88; border: 3px solid #111; box-shadow: 4px 4px 0 #111; }
+		/* no modelo 2 a ordem inverte para quebrar a repetição */
+		.m2 .wrap { grid-template-columns: 360px minmax(0, 1fr); }
+		.m2 .info { order: -1; }
+		.m2 .phone { right: auto; left: -24px; }
+
+		/* como funciona a oferta */
+		.deal { background: var(--ink); color: var(--paper); padding-block: clamp(56px, 8vw, 100px); }
+		.deal h2 { font-weight: 800; font-size: clamp(34px, 4.4vw, 56px); line-height: 1.05; letter-spacing: -.01em; max-width: 18ch; text-wrap: balance; }
+		.deal .cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; margin-top: 44px; }
+		.deal h3 { font-size: 19px; font-weight: 600; margin-bottom: 8px; padding-top: 16px; border-top: 2px solid var(--paper); }
+		.deal p { color: #cfc9bf; }
+		.deal .end { margin-top: 56px; font-size: 21px; max-width: 640px; }
+		.deal .end b { color: var(--paper); font-weight: 600; }
+		footer { background: var(--ink); color: #8d877e; font-size: 14px; border-top: 1px solid #34312d; }
+		footer .wrap { padding-block: 22px; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+
+		/* só uma animação: as faixas sobem de leve ao aparecer */
+		@media (prefers-reduced-motion: no-preference) {
+			.reveal { opacity: 0; translate: 0 32px; transition: opacity .9s ease, translate .9s cubic-bezier(.2,.7,.2,1); }
+			.reveal.in { opacity: 1; translate: 0 0; }
+		}
+
+		@media (max-width: 960px) {
+			.top .lead { grid-template-columns: 1fr; gap: 28px; }
+			.model .wrap, .m2 .wrap { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+			.m2 .info { order: 0; }
+			.phone { right: 8px; }
+			.m2 .phone { left: auto; right: 8px; }
+			.deal .cols { grid-template-columns: 1fr; gap: 24px; }
+		}
+		@media (max-width: 600px) {
+			.top h1 { margin-top: 36px; }
+			.phone { width: 34%; border-width: 4px; border-radius: 18px; }
+			.screen .bar { height: 22px; }
+		}
+	</style>
+</head>
+<body>
+	<header class="top">
+		<div class="wrap">
+			<div class="by"><span>Cauã Diniz · estudante de TI no IBMR, Rio de Janeiro</span><span>Sites para estúdios de tatuagem</span></div>
+			<h1>Três esboços do que o site do seu estúdio pode ser</h1>
+			<div class="lead">
+				<p>Estes modelos não são pacotes prontos. São esboços, para mostrar até onde dá para chegar. O site do seu estúdio é feito junto com você: pode partir de um deles, misturar ideias dos três ou seguir outro caminho, com as suas fotos, os seus tatuadores, os seus preços e o seu WhatsApp.</p>
+				<ul>
+					<li><b>Os três mostram</b><span>WhatsApp em um toque, mapa, Google</span></li>
+					<li><b>Funcionam em</b><span>celular e computador</span></li>
+					<li><b>Fotos dos modelos</b><span>ilustrativas, do banco Unsplash</span></li>
+				</ul>
+			</div>
+		</div>
+	</header>
+
+	<main>
+		<section class="model m1" aria-labelledby="t1">
+			<div class="wrap">
+				<div class="shots reveal">
+					<div class="screen desk"><div class="bar"><i></i><i></i><i></i></div><div class="view" data-w="1280"><iframe src="modelo-1-flash/index.html" title="Modelo Sete Facas no computador" loading="lazy" tabindex="-1" scrolling="no"></iframe></div></div>
+					<div class="phone"><div class="view" data-w="390"><iframe src="modelo-1-flash/index.html" title="Modelo Sete Facas no celular" loading="lazy" tabindex="-1" scrolling="no"></iframe></div></div>
+				</div>
+				<div class="info reveal">
+					<p class="kind">Para tradicional e old school</p>
+					<h2 id="t1">Sete <em>Facas</em></h2>
+					<p>O site imita a parede do estúdio: papel envelhecido, letra gótica e a folha de flash com preço. Quando um desenho é tatuado, ganha o carimbo de "feito".</p>
+					<dl>
+						<div><dt>Destaque</dt><dd>Flash com preço e pedido direto pelo WhatsApp</dd></div>
+						<div><dt>Seções</dt><dd>Flash, trabalhos, tatuadores, informações, endereço</dd></div>
+					</dl>
+					<a class="open" href="modelo-1-flash/">Abrir o site completo</a>
+				</div>
+			</div>
+		</section>
+
+		<section class="model m2" aria-labelledby="t2">
+			<div class="wrap">
+				<div class="shots reveal">
+					<div class="screen desk"><div class="bar"><i></i><i></i><i></i></div><div class="view" data-w="1280"><iframe src="modelo-2-portfolio/index.html" title="Modelo Juliana Alves no computador" loading="lazy" tabindex="-1" scrolling="no"></iframe></div></div>
+					<div class="phone"><div class="view" data-w="390"><iframe src="modelo-2-portfolio/index.html" title="Modelo Juliana Alves no celular" loading="lazy" tabindex="-1" scrolling="no"></iframe></div></div>
+				</div>
+				<div class="info reveal">
+					<p class="kind">Para fine line e tatuadora que trabalha sozinha</p>
+					<h2 id="t2">Juliana <i>Alves</i></h2>
+					<p>Como o portfólio de uma artista: fotos grandes, muito espaço em branco e letra elegante. Traz a tabela de valores, o passo a passo para agendar e os cuidados depois da tatuagem.</p>
+					<dl>
+						<div><dt>Destaque</dt><dd>Responde as perguntas que mais chegam no WhatsApp</dd></div>
+						<div><dt>Seções</dt><dd>Trabalhos, sobre, desenhos, valores, cuidados, dúvidas</dd></div>
+					</dl>
+					<a class="open" href="modelo-2-portfolio/">Abrir o site completo</a>
+				</div>
+			</div>
+		</section>
+
+		<section class="model m3" aria-labelledby="t3">
+			<div class="wrap">
+				<div class="shots reveal">
+					<div class="screen desk"><div class="bar"><i></i><i></i><i></i></div><div class="view" data-w="1280"><iframe src="modelo-3-zine/index.html" title="Modelo Porão 77 no computador" loading="lazy" tabindex="-1" scrolling="no"></iframe></div></div>
+					<div class="phone"><div class="view" data-w="390"><iframe src="modelo-3-zine/index.html" title="Modelo Porão 77 no celular" loading="lazy" tabindex="-1" scrolling="no"></iframe></div></div>
+				</div>
+				<div class="info reveal">
+					<p class="kind">Para estúdio com vários tatuadores</p>
+					<h2 id="t3">Porão <span>77</span></h2>
+					<p>Visual de fanzine: xerox, fita crepe e letra recortada. Cada tatuador tem a própria faixa com foto e contato, e o cartaz do próximo flash day fica logo no começo.</p>
+					<dl>
+						<div><dt>Destaque</dt><dd>Agenda separada por tatuador e aviso de flash day</dd></div>
+						<div><dt>Seções</dt><dd>Flash day, parede de fotos, quem tatua, informações</dd></div>
+					</dl>
+					<a class="open" href="modelo-3-zine/">Abrir o site completo</a>
+				</div>
+			</div>
+		</section>
+
+		<section class="deal" aria-labelledby="t4">
+			<div class="wrap">
+				<h2 id="t4">Você só paga se o site funcionar para você</h2>
+				<div class="cols">
+					<div><h3>Conversa</h3><p>Você me conta como é o estúdio e o que quer mostrar. Os esboços servem de ponto de partida, não de regra.</p></div>
+					<div><h3>Eu desenvolvo</h3><p>Um site com a cara do seu estúdio, com as suas fotos, os seus textos e os seus preços. Você revisa antes de ir para o ar.</p></div>
+					<div><h3>30 dias de teste</h3><p>O site fica no ar por 30 dias sem custo. Se gostar do resultado, a gente fecha o serviço depois desse prazo.</p></div>
+				</div>
+				<p class="end"><b>Alguma ideia chamou sua atenção?</b> Responda a nossa conversa no WhatsApp contando o que gostou, e a gente parte daí.</p>
+			</div>
+		</section>
+	</main>
+
+	<footer>
+		<div class="wrap"><span>Cauã Diniz · Rio de Janeiro</span><span>Os estúdios dos esboços são fictícios.</span></div>
+	</footer>
+
+	<script>
+		{
+			/* encaixa cada prévia no tamanho da moldura */
+			const fit = () => {
+				for (const v of document.querySelectorAll('.view')) {
+					const f = v.querySelector('iframe');
+					const w = +v.dataset.w;
+					const s = v.clientWidth / w;
+					f.style.width = w + 'px';
+					f.style.height = (v.clientHeight / s) + 'px';
+					f.style.transform = 'scale(' + s + ')';
+				}
+			};
+			const ro = new ResizeObserver(fit);
+			document.querySelectorAll('.view').forEach((v) => ro.observe(v));
+			fit();
+
+			if (!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
+				const io = new IntersectionObserver((entries) => {
+					for (const e of entries) if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+				}, { rootMargin: '0px 0px -8% 0px' });
+				document.querySelectorAll('.reveal').forEach((el, i) => { el.style.transitionDelay = (i % 2) * 120 + 'ms'; io.observe(el); });
+			}
+		}
+	</script>
+</body>
+</html>

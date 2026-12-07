@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+	<!-- Desenhos de exemplo no estilo "flash" de tatuagem. Troque a galeria pelas fotos reais do estúdio. -->
+	<symbol id="rosa" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+		<path d="M50 28c-10 0-17 7-17 16s7 16 17 16 17-7 17-16-7-16-17-16z"/>
+		<path d="M50 36c-5 0-8 3-8 8s3 7 8 7 7-3 7-7"/>
+		<path d="M42 44c-2-7 2-12 9-12"/>
+		<path d="M58 40c3 3 3 8 0 11"/>
+		<path d="M33 44c-7-2-10-9-6-15 7 1 11 6 11 11"/>
+		<path d="M67 44c7-2 10-9 6-15-7 1-11 6-11 11"/>
+		<path d="M50 60v32"/>
+		<path d="M50 73c-8-7-19-5-21 2 7 5 16 4 21-2z"/>
+		<path d="M50 82c8-7 19-5 21 2-7 5-16 4-21-2z"/>
+	</g></symbol>
+	<symbol id="andorinha" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+		<path d="M14 36c12 1 22 8 28 18 3-11 12-19 25-21-4 6-4 12-1 16 7 0 13 4 16 11-9-2-15 0-19 4l11 19c-9-2-16-8-20-15-7 7-16 9-25 7 7-4 11-11 11-17C30 56 20 48 14 36z"/>
+		<circle cx="70" cy="42" r="1.8" fill="currentColor"/>
+		<path d="M44 58c6 2 12 1 17-3"/>
+	</g></symbol>
+	<symbol id="adaga" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+		<path d="M50 6l8 50H42z"/>
+		<path d="M50 14v40"/>
+		<path d="M30 57c8-3 32-3 40 0"/>
+		<rect x="45" y="59" width="10" height="22" rx="3"/>
+		<path d="M45 65h10M45 71h10M45 77h10"/>
+		<circle cx="50" cy="87" r="5"/>
+	</g></symbol>
+	<symbol id="lua" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+		<path d="M60 18a33 33 0 1 0 0 64 27 27 0 1 1 0-64z"/>
+		<path d="M76 24l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/>
+		<path d="M82 58l1.5 4.5 4.5 1.5-4.5 1.5L82 70l-1.5-4.5L76 64l4.5-1.5z"/>
+		<circle cx="40" cy="42" r="2" fill="currentColor"/><circle cx="34" cy="60" r="1.5" fill="currentColor"/>
+	</g></symbol>
+	<symbol id="serpente" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+		<path d="M18 84c18 8 44 2 44-12S36 58 36 46s14-18 28-14"/>
+		<path d="M26 80c14 4 30 0 30-8"/>
+		<path d="M64 32c7-3 14-1 16 4-2 5-9 7-16 5"/>
+		<path d="M80 36l7-2m-7 2l7 3"/>
+		<circle cx="70" cy="35" r="1.5" fill="currentColor"/>
+		<path d="M44 52l6-4M40 62l7-2M48 70l6 2"/>
+	</g></symbol>
+	<symbol id="olho" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+		<path d="M12 52c10-15 23-22 38-22s28 7 38 22c-10 15-23 22-38 22S22 67 12 52z"/>
+		<circle cx="50" cy="52" r="12"/>
+		<circle cx="50" cy="52" r="4.5" fill="currentColor"/>
+		<path d="M50 12v9M28 18l5 8M72 18l-5 8M14 30l8 6M86 30l-8 6"/>
+		<path d="M44 86l6 6 6-6"/>
+	</g></symbol>
+	<symbol id="coracao" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+		<path d="M50 84C30 68 17 56 17 41c0-10 7-18 17-18 7 0 12 4 16 10 4-6 9-10 16-10 10 0 17 8 17 18 0 15-13 27-33 43z"/>
+		<path d="M8 50h84l-7 8 7 8H8l7-8z"/>
+		<path d="M50 12v8M42 16l8 4 8-4"/>
+	</g></symbol>
+</svg>

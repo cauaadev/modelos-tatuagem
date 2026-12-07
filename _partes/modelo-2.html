@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<!-- TROCAR: nome da tatuadora, bairro e cidade -->
+	<title>Juliana Alves · tatuagem fine line em Botafogo, Rio de Janeiro</title>
+	<meta name="description" content="Tatuagem fine line e botânica em Botafogo, Rio de Janeiro. Atendimento individual com hora marcada.">
+	<meta property="og:title" content="Juliana Alves · tatuagem">
+	<meta property="og:description" content="Fine line e botânica em Botafogo, Rio de Janeiro.">
+	<meta property="og:type" content="website">
+	<meta name="theme-color" content="#f3efe8">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+	<script type="application/ld+json">
+	{
+		"@context": "https://schema.org",
+		"@type": "TattooParlor",
+		"name": "Juliana Alves Tatuagem",
+		"telephone": "+55 21 90000-0000",
+		"address": { "@type": "PostalAddress", "streetAddress": "Rua Voluntários da Pátria, 00, sala 000", "addressLocality": "Rio de Janeiro", "addressRegion": "RJ", "addressCountry": "BR" },
+		"openingHours": ["Tu-Fr 10:00-18:00"]
+	}
+	</script>
+	<style>
+		:root { --bg: #f3efe8; --ink: #24211d; --soft: #77716a; --line: #d8d1c5; --tile: #e5dfd4; --accent: #8e5a45; }
+		* { box-sizing: border-box; margin: 0; padding: 0; }
+		html { scroll-behavior: smooth; }
+		body { background: var(--bg); color: var(--ink); font-family: "EB Garamond", Georgia, serif; font-size: 20px; line-height: 1.55; }
+		a { color: inherit; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+		svg { display: block; }
+		.wrap { width: min(1280px, 100% - 64px); margin-inline: auto; }
+		.display { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 300; line-height: 1; letter-spacing: -.01em; }
+		.sc { font-variant: all-small-caps; letter-spacing: .12em; font-size: 17px; color: var(--soft); }
+
+		/* TROCAR: cada .ph vira <img src="fotos/..." alt="..."> com a mesma classe de formato */
+		.ph { background: var(--tile); display: grid; place-items: center; color: #8a8378; width: 100%; }
+		.ph svg { width: 38%; }
+		img.ph { object-fit: cover; display: block; }
+
+		header { border-bottom: 1px solid var(--line); }
+		header .wrap { display: flex; justify-content: space-between; align-items: center; padding-block: 22px; gap: 20px; }
+		.mark { font-family: "Cormorant Garamond", serif; font-size: 26px; text-decoration: none; }
+		.mark i { color: var(--soft); }
+		nav { display: flex; gap: 30px; font-size: 18px; }
+		nav a { text-decoration: none; }
+		nav a:hover { text-decoration: underline; }
+
+		/* abertura */
+		.hero { display: grid; grid-template-columns: 1.25fr 1fr; gap: 64px; align-items: end; padding-block: 72px 96px; }
+		.hero h1 { font-size: clamp(76px, 10.5vw, 168px); }
+		.hero h1 i { color: var(--accent); }
+		.hero .intro { font-size: 24px; max-width: 520px; margin-top: 36px; }
+		.hero .status { margin-top: 30px; display: flex; gap: 28px; flex-wrap: wrap; align-items: center; }
+		.hero .status span::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #5d7f52; margin-right: 10px; vertical-align: 3px; }
+		.btn { display: inline-block; border: 1px solid var(--ink); padding: 14px 26px; text-decoration: none; font-size: 18px; transition: background .2s, color .2s; }
+		.btn:hover, .btn.solid { background: var(--ink); color: var(--bg); }
+		.btn.solid:hover { background: var(--accent); border-color: var(--accent); }
+		.hero figure .ph { aspect-ratio: 4 / 5; }
+		.hero figcaption { margin-top: 10px; font-size: 16px; color: var(--soft); text-align: right; }
+
+		section { padding-block: 96px; border-top: 1px solid var(--line); }
+		.head { display: grid; grid-template-columns: 1fr 2fr; gap: 64px; margin-bottom: 56px; align-items: end; }
+		.head h2 { font-size: clamp(48px, 6vw, 84px); }
+		.head p { color: var(--soft); max-width: 560px; }
+
+		/* trabalhos: grade editorial com fotos grandes */
+		.works { display: grid; grid-template-columns: repeat(12, 1fr); gap: 48px 32px; }
+		.works figure:nth-child(1) { grid-column: 1 / 8; }
+		.works figure:nth-child(2) { grid-column: 8 / 13; align-self: end; }
+		.works figure:nth-child(3) { grid-column: 1 / 5; }
+		.works figure:nth-child(4) { grid-column: 5 / 9; margin-top: 90px; }
+		.works figure:nth-child(5) { grid-column: 9 / 13; }
+		.works figure:nth-child(6) { grid-column: 2 / 7; }
+		.works figure:nth-child(7) { grid-column: 7 / 13; margin-top: 60px; }
+		.r-land { aspect-ratio: 4 / 3; } .r-port { aspect-ratio: 4 / 5; } .r-tall { aspect-ratio: 3 / 4.4; } .r-sq { aspect-ratio: 1; }
+		.works figcaption { display: flex; justify-content: space-between; gap: 16px; margin-top: 12px; font-size: 17px; }
+		.works figcaption span { color: var(--soft); }
+		.more { margin-top: 56px; text-align: center; }
+
+		/* sobre */
+		.about { display: grid; grid-template-columns: 5fr 7fr; gap: 80px; align-items: center; }
+		.about .ph { aspect-ratio: 4 / 5; }
+		.about h2 { font-size: clamp(48px, 6vw, 84px); margin-bottom: 28px; }
+		.about p + p { margin-top: 16px; }
+		.about dl { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 40px; border-top: 1px solid var(--line); padding-top: 24px; }
+		.about dt { font-family: "Cormorant Garamond", serif; font-size: 44px; line-height: 1; }
+		.about dd { color: var(--soft); font-size: 17px; margin-top: 6px; }
+
+		/* desenhos disponíveis */
+		.flash { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
+		.flash a { text-decoration: none; display: block; }
+		.flash .ph { aspect-ratio: 1; background: transparent; border: 1px solid var(--line); color: var(--ink); transition: border-color .2s; }
+		.flash a:hover .ph { border-color: var(--ink); }
+		.flash .ph svg { width: 50%; stroke-width: .6; }
+		.flash p { display: flex; justify-content: space-between; margin-top: 12px; font-size: 18px; }
+		.flash p span { color: var(--soft); }
+
+		/* valores e agendamento */
+		.two { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; }
+		.two h3 { font-family: "Cormorant Garamond", serif; font-weight: 400; font-size: 40px; margin-bottom: 22px; }
+		table { width: 100%; border-collapse: collapse; }
+		td { padding: 16px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+		td:last-child { text-align: right; white-space: nowrap; padding-left: 20px; }
+		td small { display: block; color: var(--soft); font-size: 16px; }
+		.note { color: var(--soft); font-style: italic; margin-top: 18px; font-size: 18px; }
+		.steps { list-style: none; counter-reset: s; }
+		.steps li { counter-increment: s; display: grid; grid-template-columns: 56px 1fr; padding: 16px 0; border-bottom: 1px solid var(--line); }
+		.steps li::before { content: counter(s, upper-roman); font-family: "Cormorant Garamond", serif; font-size: 26px; color: var(--accent); line-height: 1.2; }
+
+		/* cuidados e dúvidas */
+		.care { list-style: none; counter-reset: c; }
+		.care li { counter-increment: c; display: grid; grid-template-columns: 56px 1fr; padding: 14px 0; border-bottom: 1px solid var(--line); }
+		.care li::before { content: counter(c, decimal-leading-zero); color: var(--soft); font-size: 17px; padding-top: 2px; }
+		details { border-bottom: 1px solid var(--line); padding: 16px 0; }
+		summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 20px; }
+		summary::-webkit-details-marker { display: none; }
+		summary::after { content: "+"; font-family: "Cormorant Garamond", serif; font-size: 28px; line-height: 1; color: var(--soft); }
+		details[open] summary::after { content: "–"; }
+		details p { color: var(--soft); margin-top: 10px; max-width: 560px; }
+
+		/* contato */
+		.contact { background: var(--ink); color: var(--bg); border-top: 0; }
+		.contact .wrap { display: grid; grid-template-columns: 1.2fr 1fr; gap: 80px; align-items: start; }
+		.contact h2 { font-size: clamp(56px, 8vw, 120px); }
+		.contact h2 i { color: #d3a58f; }
+		.contact .lead { font-size: 22px; margin: 28px 0 36px; max-width: 480px; color: #d9d2c6; }
+		.contact .btn { border-color: var(--bg); }
+		.contact .btn.solid { background: var(--bg); color: var(--ink); }
+		.contact .btn.solid:hover { background: #d3a58f; border-color: #d3a58f; }
+		.contact .btns { display: flex; gap: 14px; flex-wrap: wrap; }
+		.contact dl { display: grid; grid-template-columns: auto 1fr; gap: 10px 26px; }
+		.contact dt { font-variant: all-small-caps; letter-spacing: .12em; color: #a9a196; }
+		.contact iframe { width: 100%; height: 260px; border: 0; margin-top: 30px; filter: grayscale(1) invert(.88) contrast(.9); }
+
+		footer { background: var(--ink); color: #a9a196; font-size: 16px; border-top: 1px solid #3a3530; }
+		footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; padding-block: 24px; }
+
+		@media (max-width: 1000px) {
+			.wrap { width: calc(100% - 40px); }
+			nav { display: none; }
+			.hero { grid-template-columns: 1fr; gap: 44px; padding-block: 48px 72px; }
+			.head { grid-template-columns: 1fr; gap: 16px; margin-bottom: 40px; }
+			.works { grid-template-columns: 1fr 1fr; gap: 32px 16px; }
+			.works figure:nth-child(n) { grid-column: auto; margin-top: 0; }
+			.works figure:nth-child(1), .works figure:nth-child(7) { grid-column: 1 / -1; }
+			.about, .two, .contact .wrap { grid-template-columns: 1fr; gap: 48px; }
+			.flash { grid-template-columns: 1fr 1fr; gap: 20px; }
+			section { padding-block: 72px; }
+		}
+		@media (max-width: 520px) {
+			body { font-size: 18px; }
+			.works figcaption { flex-direction: column; gap: 0; font-size: 16px; }
+			.about dl { grid-template-columns: 1fr 1fr 1fr; gap: 12px; }
+			.about dt { font-size: 34px; }
+			.hero .intro { font-size: 21px; }
+		}
+		.zoom { overflow: hidden; }
+		.zoom img { transition: scale 1.4s cubic-bezier(.2,.7,.2,1); }
+		figure:hover .zoom img, .about:hover .zoom img { scale: 1.04; }
+		@media (prefers-reduced-motion: no-preference) {
+			.hero-img img { animation: settle 2.2s cubic-bezier(.2,.7,.2,1) both; }
+			@keyframes settle { from { scale: 1.12; opacity: 0; } to { scale: 1; opacity: 1; } }
+		}
+		/* animações suaves ao rolar a página (desligadas para quem pede menos movimento) */
+		@media (prefers-reduced-motion: no-preference) {
+			.reveal { opacity: 0; translate: 0 28px; transition: opacity .9s ease, translate .9s cubic-bezier(.2,.7,.2,1); }
+			.reveal.in { opacity: 1; translate: 0 0; }
+		}
+	</style>
+</head>
+<body>
+	{{DESENHOS}}
+
+	<header>
+		<div class="wrap">
+			<a class="mark" href="#">Juliana Alves <i>tatuagem</i></a>
+			<nav aria-label="Seções">
+				<a href="#trabalhos">Trabalhos</a>
+				<a href="#sobre">Sobre</a>
+				<a href="#desenhos">Desenhos</a>
+				<a href="#valores">Valores</a>
+				<a href="#contato">Contato</a>
+			</nav>
+		</div>
+	</header>
+
+	<main>
+		<div class="wrap hero">
+			<div>
+				<p class="sc">Fine line · Botafogo, Rio de Janeiro</p>
+				<h1 class="display">Juliana <i>Alves</i></h1>
+				<!-- TROCAR: apresentação curta e status da agenda -->
+				<p class="intro">Tatuagens delicadas, com traço fino, flores e desenhos pequenos. Atendimento individual, com hora marcada.</p>
+				<div class="status">
+					<a class="btn solid" href="https://wa.me/5521900000000?text=Ol%C3%A1%2C%20Juliana!%20Gostaria%20de%20fazer%20um%20or%C3%A7amento." target="_blank" rel="noopener">Fazer orçamento</a>
+					<span>Agenda de janeiro aberta</span>
+				</div>
+			</div>
+			<figure>
+				<div class="zoom hero-img"><img class="ph" src="https://images.unsplash.com/photo-1596896734952-c4c1cd2efe0f?w=1200&q=80&auto=format&fit=crop" alt="Tatuagem floral em traço fino na coxa" style="aspect-ratio: 4 / 5" fetchpriority="high"></div>
+				<figcaption>Floral, coxa</figcaption>
+			</figure>
+		</div>
+
+		<section id="trabalhos">
+			<div class="wrap">
+				<div class="head">
+					<h2 class="display">Trabalhos</h2>
+					<p>Uma seleção dos trabalhos recentes. Todos os desenhos são feitos sob medida para cada cliente.</p>
+				</div>
+				<!-- TROCAR: 7 fotos dos trabalhos, com legenda curta (desenho e local do corpo) -->
+				<div class="works">
+					<figure><div class="zoom"><img class="ph r-land" src="https://images.unsplash.com/photo-1651692883249-ed36b3523419?w=1000&q=80&auto=format&fit=crop" alt="Tatuagem de traço fino no braço" loading="lazy"></div><figcaption>Ramo <span>braço</span></figcaption></figure>
+					<figure><div class="zoom"><img class="ph r-port" src="https://images.unsplash.com/photo-1627960630431-270d04164a22?w=1000&q=80&auto=format&fit=crop" alt="Tatuagem fina na mão" loading="lazy"></div><figcaption>Olho <span>mão</span></figcaption></figure>
+					<figure><div class="zoom"><img class="ph r-tall" src="https://images.unsplash.com/photo-1570168983832-8989dae1522e?w=1000&q=80&auto=format&fit=crop" alt="Escrita fina no braço" loading="lazy"></div><figcaption>Escrita <span>braço</span></figcaption></figure>
+					<figure><div class="zoom"><img class="ph r-sq" src="https://images.unsplash.com/photo-1736628283631-8d9c8167fa88?w=1000&q=80&auto=format&fit=crop" alt="Pequeno coração tatuado no dedo" loading="lazy"></div><figcaption>Coração <span>dedo</span></figcaption></figure>
+					<figure><div class="zoom"><img class="ph r-tall" src="https://images.unsplash.com/photo-1562962230-16e4623d36e6?w=1000&q=80&auto=format&fit=crop" alt="Tatuagem floral em preto e branco no antebraço" loading="lazy"></div><figcaption>Floral <span>antebraço</span></figcaption></figure>
+					<figure><div class="zoom"><img class="ph r-port" src="https://images.unsplash.com/photo-1547754145-ef9ff306e3f3?w=1000&q=80&auto=format&fit=crop" alt="Escrita fina no ombro" loading="lazy"></div><figcaption>Escrita <span>ombro</span></figcaption></figure>
+					<figure><div class="zoom"><img class="ph r-land" src="https://images.unsplash.com/photo-1562379825-415aea84ebcf?w=1000&q=80&auto=format&fit=crop" alt="Tatuagens finas nas mãos" loading="lazy"></div><figcaption>Pequenas <span>mãos</span></figcaption></figure>
+				</div>
+				<!-- TROCAR: @ do Instagram -->
+				<p class="more"><a class="btn" href="https://instagram.com/" target="_blank" rel="noopener">Ver mais no Instagram</a></p>
+			</div>
+		</section>
+
+		<section id="sobre">
+			<div class="wrap about">
+				<!-- TROCAR: foto da tatuadora trabalhando ou do espaço -->
+				<div class="zoom"><img class="ph" src="https://images.unsplash.com/photo-1542744383-8c330d91f4b1?w=1000&q=80&auto=format&fit=crop" alt="Tatuadora segurando a máquina de tatuagem" loading="lazy" style="aspect-ratio: 4 / 5"></div>
+				<div>
+					<p class="sc">Sobre</p>
+					<h2 class="display">O estúdio</h2>
+					<!-- TROCAR: texto sobre ela, com dados reais -->
+					<p>Sou tatuadora desde 2017 e trabalho com fine line, botânica e desenhos pequenos. Cada projeto é desenhado a partir da referência e do local do corpo escolhido por você.</p>
+					<p>O atendimento é individual, em uma sala particular em Botafogo. Todo o material é descartável e o espaço segue as normas da vigilância sanitária.</p>
+					<dl>
+						<div><dt>2017</dt><dd>início na tatuagem</dd></div>
+						<div><dt>1:1</dt><dd>atendimento individual</dd></div>
+						<div><dt>60 dias</dt><dd>para retoque gratuito</dd></div>
+					</dl>
+				</div>
+			</div>
+		</section>
+
+		<section id="desenhos">
+			<div class="wrap">
+				<div class="head">
+					<h2 class="display">Desenhos disponíveis</h2>
+					<p>Desenhos prontos para tatuar, com valor fechado. Cada um é tatuado uma única vez.</p>
+				</div>
+				<!-- TROCAR: desenhos prontos dela, tamanho e valor -->
+				<div class="flash">
+					<a href="https://wa.me/5521900000000?text=Ol%C3%A1%2C%20Juliana!%20Tenho%20interesse%20no%20desenho%20Ramo." target="_blank" rel="noopener"><div class="ph"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#rosa"/></svg></div><p>Ramo <span>6 cm · R$ 350</span></p></a>
+					<a href="https://wa.me/5521900000000?text=Ol%C3%A1%2C%20Juliana!%20Tenho%20interesse%20no%20desenho%20Lua." target="_blank" rel="noopener"><div class="ph"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#lua"/></svg></div><p>Lua <span>5 cm · R$ 300</span></p></a>
+					<a href="https://wa.me/5521900000000?text=Ol%C3%A1%2C%20Juliana!%20Tenho%20interesse%20no%20desenho%20Andorinha." target="_blank" rel="noopener"><div class="ph"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#andorinha"/></svg></div><p>Andorinha <span>7 cm · R$ 380</span></p></a>
+					<a href="https://wa.me/5521900000000?text=Ol%C3%A1%2C%20Juliana!%20Tenho%20interesse%20no%20desenho%20Serpente." target="_blank" rel="noopener"><div class="ph"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#serpente"/></svg></div><p>Serpente <span>10 cm · R$ 450</span></p></a>
+				</div>
+			</div>
+		</section>
+
+		<section id="valores">
+			<div class="wrap two">
+				<!-- TROCAR: faixas de valor dela -->
+				<div>
+					<h3>Valores</h3>
+					<table>
+						<tr><td>Pequena<small>até 5 cm</small></td><td>a partir de R$ 300</td></tr>
+						<tr><td>Média<small>de 5 a 12 cm</small></td><td>R$ 400 a R$ 800</td></tr>
+						<tr><td>Grande<small>acima de 12 cm</small></td><td>sob orçamento</td></tr>
+					</table>
+					<p class="note">Os valores variam conforme o nível de detalhe e o local do corpo.</p>
+				</div>
+				<div>
+					<h3>Como agendar</h3>
+					<ol class="steps">
+						<li><span>Envie pelo WhatsApp a sua ideia, o local do corpo e o tamanho aproximado em centímetros.</span></li>
+						<li><span>Você recebe o orçamento e as datas disponíveis.</span></li>
+						<li><span>O horário é confirmado com um sinal de 30% via Pix, descontado do valor final.</span></li>
+						<li><span>O desenho é apresentado no dia da sessão, e ajustes podem ser feitos antes de começar.</span></li>
+					</ol>
+				</div>
+			</div>
+		</section>
+
+		<section id="cuidados">
+			<div class="wrap two">
+				<div>
+					<h3>Cuidados depois</h3>
+					<ol class="care">
+						<li><span>Retire o filme após 4 horas e lave com sabonete neutro e água fria.</span></li>
+						<li><span>Seque com papel toalha, sem esfregar, e aplique uma camada fina da pomada indicada 3 vezes ao dia.</span></li>
+						<li><span>Evite sol, piscina e mar por 15 dias.</span></li>
+						<li><span>Não arranque as casquinhas que se formarem.</span></li>
+					</ol>
+				</div>
+				<div>
+					<h3>Dúvidas frequentes</h3>
+					<!-- TROCAR: perguntas que ela mais recebe -->
+					<details><summary>Dói muito?</summary><p>Depende do local do corpo. Em geral, tatuagens finas e pequenas são rápidas e bem toleradas.</p></details>
+					<details><summary>Posso levar acompanhante?</summary><p>Sim, uma pessoa. O espaço é pequeno.</p></details>
+					<details><summary>Faz cobertura de tatuagem?</summary><p>Não trabalho com coberturas, porque o traço fino não cobre tatuagens antigas.</p></details>
+					<details><summary>Quais as formas de pagamento?</summary><p>Pix, débito ou crédito em até 3 vezes.</p></details>
+					<details><summary>Atende menores de idade?</summary><p>Não. Atendimento somente para maiores de 18 anos, com documento.</p></details>
+				</div>
+			</div>
+		</section>
+
+		<section class="contact" id="contato">
+			<div class="wrap">
+				<div>
+					<h2 class="display">Agende a sua <i>tatuagem</i></h2>
+					<p class="lead">Envie a sua ideia pelo WhatsApp. Respondo em até dois dias úteis.</p>
+					<div class="btns">
+						<a class="btn solid" href="https://wa.me/5521900000000?text=Ol%C3%A1%2C%20Juliana!%20Gostaria%20de%20fazer%20um%20or%C3%A7amento." target="_blank" rel="noopener">WhatsApp</a>
+						<a class="btn" href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a>
+					</div>
+				</div>
+				<div>
+					<!-- TROCAR: endereço, horário, telefone e mapa (parâmetro q=) -->
+					<dl>
+						<dt>Endereço</dt><dd>Rua Voluntários da Pátria, 00, sala 000<br>Botafogo, Rio de Janeiro</dd>
+						<dt>Horário</dt><dd>Terça a sexta, das 10h às 18h<br>Somente com hora marcada</dd>
+						<dt>Telefone</dt><dd>(21) 90000-0000</dd>
+					</dl>
+					<iframe title="Mapa" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Volunt%C3%A1rios+da+P%C3%A1tria,+Botafogo,+Rio+de+Janeiro&output=embed"></iframe>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<footer>
+		<div class="wrap">
+			<span>Juliana Alves · tatuagem · Botafogo, Rio de Janeiro</span>
+			<span>Atendimento para maiores de 18 anos</span>
+		</div>
+	</footer>
+	<script>
+		/* TROCAR nada aqui: só faz os blocos aparecerem suavemente ao rolar */
+		(() => {
+			if (matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
+			const els = document.querySelectorAll('.hero > div, .head, .works figure, .more, .about > *, .flash > a, .two > div, .contact .wrap > div');
+			const io = new IntersectionObserver((entries) => {
+				for (const e of entries) if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+			}, { rootMargin: '0px 0px -8% 0px' });
+			els.forEach((el) => {
+				const i = [...el.parentElement.children].indexOf(el) % 6;
+				el.style.transitionDelay = (i * 90) + 'ms';
+				el.classList.add('reveal');
+				io.observe(el);
+			});
+		})();
+	</script>
+</body>
+</html>

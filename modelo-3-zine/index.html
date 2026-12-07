@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<!-- TROCAR: nome do estúdio, bairro e cidade -->
+	<title>Porão 77 · estúdio de tatuagem na Tijuca, Rio de Janeiro</title>
+	<meta name="description" content="Estúdio de tatuagem na Tijuca, Rio de Janeiro, com quatro tatuadores e flash day mensal.">
+	<meta property="og:title" content="Porão 77 · tatuagem">
+	<meta property="og:description" content="Estúdio de tatuagem na Tijuca, Rio de Janeiro.">
+	<meta property="og:type" content="website">
+	<meta name="theme-color" content="#f1efe8">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Narrow:wght@400;600&family=Rock+Salt&display=swap" rel="stylesheet">
+	<script type="application/ld+json">
+	{
+		"@context": "https://schema.org",
+		"@type": "TattooParlor",
+		"name": "Porão 77",
+		"telephone": "+55 21 90000-0000",
+		"address": { "@type": "PostalAddress", "streetAddress": "Rua Conde de Bonfim, 00, loja B", "addressLocality": "Rio de Janeiro", "addressRegion": "RJ", "addressCountry": "BR" },
+		"openingHours": ["Tu-Sa 13:00-21:00"]
+	}
+	</script>
+	<style>
+		:root { --paper: #f1efe8; --ink: #111; --hot: #ff2e88; --gray: #555; }
+		* { box-sizing: border-box; margin: 0; padding: 0; }
+		html { overflow-x: clip; }
+		body {
+			background: var(--paper);
+			/* grão de xerox */
+			background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.4' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .22 -.05'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23g)'/%3E%3C/svg%3E");
+			color: var(--ink);
+			font-family: "Archivo Narrow", "Arial Narrow", sans-serif;
+			font-size: 18px;
+			line-height: 1.45;
+			overflow-x: clip;
+		}
+		a { color: inherit; }
+		svg { display: block; }
+		.wrap { width: min(1120px, 100% - 36px); margin-inline: auto; }
+		.scrawl { font-family: "Rock Salt", cursive; font-weight: 400; }
+		.anton { font-family: Anton, Impact, sans-serif; font-weight: 400; text-transform: uppercase; line-height: .92; }
+
+		/* topo: letras recortadas, estilo bilhete de sequestro */
+		.top { padding-top: 26px; position: relative; }
+		.top .row { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px; font-weight: 600; font-size: 15px; text-transform: uppercase; letter-spacing: .04em; border-bottom: 3px solid var(--ink); padding-bottom: 10px; }
+		.top .row a { text-decoration: none; margin-left: 18px; }
+		.top .row a:hover { background: var(--hot); }
+		.cut { margin: 40px 0 10px; font-size: clamp(64px, 15vw, 190px); display: flex; flex-wrap: wrap; gap: 0 .12em; }
+		.cut span { display: inline-block; padding: 0 .08em; }
+		.cut span:nth-child(1) { background: var(--ink); color: var(--paper); transform: rotate(-2deg); }
+		.cut span:nth-child(2) { background: var(--hot); transform: rotate(1.5deg) translateY(.06em); }
+		.lede { display: grid; grid-template-columns: 1.3fr 1fr; gap: 40px; align-items: end; margin-top: 18px; }
+		.lede p { font-size: 22px; max-width: 560px; }
+		.note { font-size: 15px; transform: rotate(-3deg); color: var(--ink); justify-self: end; max-width: 300px; line-height: 1.9; }
+		.note u { text-decoration-color: var(--hot); text-decoration-thickness: 3px; }
+
+		/* anúncio do flash day, como um cartaz colado */
+		.poster { margin: 60px auto 0; background: var(--ink); color: var(--paper); padding: 34px clamp(20px, 4vw, 48px); display: grid; grid-template-columns: auto 1fr auto; gap: 34px; align-items: center; position: relative; transform: rotate(-.6deg); }
+		.poster::before, .poster::after { content: ""; position: absolute; width: 110px; height: 30px; background: rgba(235,226,190,.75); top: -14px; }
+		.poster::before { left: 30px; transform: rotate(-6deg); }
+		.poster::after { right: 40px; transform: rotate(5deg); }
+		.poster .date { font-size: clamp(56px, 8vw, 96px); color: var(--hot); }
+		.poster h2 { font-size: clamp(30px, 4vw, 44px); }
+		.poster p { color: #cfcfcf; margin-top: 6px; }
+		.poster a { background: var(--hot); color: var(--ink); text-decoration: none; font-weight: 600; padding: 14px 18px; text-transform: uppercase; white-space: nowrap; }
+
+		section { margin-top: 90px; }
+		.label { display: flex; align-items: baseline; gap: 16px; margin-bottom: 26px; border-bottom: 3px solid var(--ink); padding-bottom: 8px; }
+		.label h2 { font-size: clamp(40px, 6vw, 68px); }
+		.label small { font-size: 15px; color: var(--gray); }
+
+		/* fotos coladas com fita */
+		.wall { display: grid; grid-template-columns: repeat(12, 1fr); gap: 26px 20px; }
+		.wall figure { position: relative; background: #fff; padding: 8px 8px 30px; box-shadow: 2px 3px 0 rgba(0,0,0,.18); }
+		.wall figure::before { content: ""; position: absolute; top: -12px; left: 50%; width: 80px; height: 24px; margin-left: -40px; background: rgba(235,226,190,.8); transform: rotate(-4deg); }
+		.wall figure:nth-child(1) { grid-column: 1 / 6; transform: rotate(-2deg); }
+		.wall figure:nth-child(2) { grid-column: 6 / 9; transform: rotate(2.5deg); margin-top: 40px; }
+		.wall figure:nth-child(3) { grid-column: 9 / 13; transform: rotate(-1deg); }
+		.wall figure:nth-child(4) { grid-column: 2 / 5; transform: rotate(1.5deg); }
+		.wall figure:nth-child(5) { grid-column: 5 / 9; transform: rotate(-2.5deg); margin-top: -20px; }
+		.wall figure:nth-child(6) { grid-column: 9 / 12; transform: rotate(3deg); }
+		/* TROCAR: cada .ph vira <img src="fotos/..." alt="..."> */
+		.ph, .wall img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: grid; place-items: center; color: var(--ink);
+			background-color: #d7d5cd;
+			background-image: radial-gradient(rgba(0,0,0,.22) 1px, transparent 1.4px);
+			background-size: 6px 6px; filter: contrast(1.1); }
+		.ph svg { width: 58%; }
+		.wall figcaption { position: absolute; bottom: 6px; left: 10px; right: 10px; font-family: "Rock Salt", cursive; font-size: 12px; }
+		.wall .hot .ph { color: var(--hot); }
+
+		/* quem tatua: lista simples, sem cards */
+		.crew { list-style: none; border-top: 1px solid var(--ink); }
+		.crew li { display: grid; grid-template-columns: 220px 1fr auto; gap: 24px; align-items: center; padding: 20px 0; border-bottom: 1px solid var(--ink); }
+		.crew .name { font-size: 40px; }
+		.crew p { color: #2b2b2b; }
+		.crew a { font-weight: 600; text-transform: uppercase; font-size: 15px; text-decoration: none; border-bottom: 3px solid var(--hot); white-space: nowrap; }
+
+		.info { display: grid; grid-template-columns: 1fr 1fr 1.2fr; gap: 34px; }
+		.info h3 { font-family: Anton, sans-serif; font-weight: 400; text-transform: uppercase; font-size: 26px; margin-bottom: 8px; }
+		.info ul { list-style: none; }
+		.info li { margin-bottom: 6px; }
+		.info li::before { content: "→ "; color: var(--hot); font-weight: 600; }
+		.info iframe { width: 100%; height: 230px; border: 3px solid var(--ink); filter: grayscale(1) contrast(1.2); }
+
+		footer { margin: 90px 0 0; background: var(--ink); color: var(--paper); padding: 26px 0 90px; font-size: 15px; }
+		footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+
+		.whats { position: fixed; right: 16px; bottom: 16px; z-index: 5; background: var(--hot); color: var(--ink); text-decoration: none; font-family: Anton, sans-serif; text-transform: uppercase; font-size: 18px; letter-spacing: .02em; padding: 12px 18px; border: 3px solid var(--ink); transform: rotate(-3deg); box-shadow: 4px 4px 0 var(--ink); }
+		.whats:hover { transform: rotate(0); }
+
+		@media (max-width: 860px) {
+			.lede { grid-template-columns: 1fr; gap: 24px; }
+			.note { justify-self: start; }
+			.poster { grid-template-columns: 1fr; gap: 16px; }
+			.poster a { justify-self: start; }
+			.wall { grid-template-columns: 1fr 1fr; gap: 26px 14px; }
+			.wall figure:nth-child(n) { grid-column: auto; margin-top: 0; }
+			.info { grid-template-columns: 1fr; }
+			.top .row nav { display: none; }
+		}
+		.wall img.ph { filter: grayscale(1) contrast(1.35) brightness(1.05); }
+		.wall figure { align-self: start; }
+		.crew .name { font-size: 56px; }
+		.wall .hot::before { background: rgba(255,46,136,.75); }
+		/* tatuadores: faixas separadas por fio, com foto */
+		.crew li { grid-template-columns: 170px 200px 1fr auto; }
+		.face { overflow: hidden; border: 3px solid var(--ink); }
+		.face img { width: 100%; aspect-ratio: 1; object-fit: cover; display: block; filter: grayscale(1) contrast(1.3); transition: filter .6s ease, scale 1s ease; }
+		.crew li:hover .face img { filter: grayscale(0) contrast(1.05); scale: 1.05; }
+		.crew li:hover .name { color: var(--hot); }
+		.crew .name { transition: color .3s; }
+		@media (max-width: 860px) {
+			.crew li { grid-template-columns: 110px 1fr; gap: 6px 18px; align-items: center; }
+			.crew .face { grid-row: span 3; align-self: start; }
+		}
+		/* animações suaves ao rolar a página (desligadas para quem pede menos movimento) */
+		@media (prefers-reduced-motion: no-preference) {
+			.reveal { opacity: 0; translate: 0 28px; transition: opacity .9s ease, translate .9s cubic-bezier(.2,.7,.2,1); }
+			.reveal.in { opacity: 1; translate: 0 0; }
+		}
+	</style>
+</head>
+<body>
+	<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+	<!-- Desenhos de exemplo no estilo "flash" de tatuagem. Troque a galeria pelas fotos reais do estúdio. -->
+	<symbol id="rosa" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+		<path d="M50 28c-10 0-17 7-17 16s7 16 17 16 17-7 17-16-7-16-17-16z"/>
+		<path d="M50 36c-5 0-8 3-8 8s3 7 8 7 7-3 7-7"/>
+		<path d="M42 44c-2-7 2-12 9-12"/>
+		<path d="M58 40c3 3 3 8 0 11"/>
+		<path d="M33 44c-7-2-10-9-6-15 7 1 11 6 11 11"/>
+		<path d="M67 44c7-2 10-9 6-15-7 1-11 6-11 11"/>
+		<path d="M50 60v32"/>
+		<path d="M50 73c-8-7-19-5-21 2 7 5 16 4 21-2z"/>
+		<path d="M50 82c8-7 19-5 21 2-7 5-16 4-21-2z"/>
+	</g></symbol>
+	<symbol id="andorinha" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+		<path d="M14 36c12 1 22 8 28 18 3-11 12-19 25-21-4 6-4 12-1 16 7 0 13 4 16 11-9-2-15 0-19 4l11 19c-9-2-16-8-20-15-7 7-16 9-25 7 7-4 11-11 11-17C30 56 20 48 14 36z"/>
+		<circle cx="70" cy="42" r="1.8" fill="currentColor"/>
+		<path d="M44 58c6 2 12 1 17-3"/>
+	</g></symbol>
+	<symbol id="adaga" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+		<path d="M50 6l8 50H42z"/>
+		<path d="M50 14v40"/>
+		<path d="M30 57c8-3 32-3 40 0"/>
+		<rect x="45" y="59" width="10" height="22" rx="3"/>
+		<path d="M45 65h10M45 71h10M45 77h10"/>
+		<circle cx="50" cy="87" r="5"/>
+	</g></symbol>
+	<symbol id="lua" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+		<path d="M60 18a33 33 0 1 0 0 64 27 27 0 1 1 0-64z"/>
+		<path d="M76 24l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/>
+		<path d="M82 58l1.5 4.5 4.5 1.5-4.5 1.5L82 70l-1.5-4.5L76 64l4.5-1.5z"/>
+		<circle cx="40" cy="42" r="2" fill="currentColor"/><circle cx="34" cy="60" r="1.5" fill="currentColor"/>
+	</g></symbol>
+	<symbol id="serpente" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+		<path d="M18 84c18 8 44 2 44-12S36 58 36 46s14-18 28-14"/>
+		<path d="M26 80c14 4 30 0 30-8"/>
+		<path d="M64 32c7-3 14-1 16 4-2 5-9 7-16 5"/>
+		<path d="M80 36l7-2m-7 2l7 3"/>
+		<circle cx="70" cy="35" r="1.5" fill="currentColor"/>
+		<path d="M44 52l6-4M40 62l7-2M48 70l6 2"/>
+	</g></symbol>
+	<symbol id="olho" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+		<path d="M12 52c10-15 23-22 38-22s28 7 38 22c-10 15-23 22-38 22S22 67 12 52z"/>
+		<circle cx="50" cy="52" r="12"/>
+		<circle cx="50" cy="52" r="4.5" fill="currentColor"/>
+		<path d="M50 12v9M28 18l5 8M72 18l-5 8M14 30l8 6M86 30l-8 6"/>
+		<path d="M44 86l6 6 6-6"/>
+	</g></symbol>
+	<symbol id="coracao" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+		<path d="M50 84C30 68 17 56 17 41c0-10 7-18 17-18 7 0 12 4 16 10 4-6 9-10 16-10 10 0 17 8 17 18 0 15-13 27-33 43z"/>
+		<path d="M8 50h84l-7 8 7 8H8l7-8z"/>
+		<path d="M50 12v8M42 16l8 4 8-4"/>
+	</g></symbol>
+</svg>
+
+
+	<header class="top wrap">
+		<div class="row">
+			<!-- TROCAR: endereço curto -->
+			<span>Conde de Bonfim, 00 · Tijuca</span>
+			<nav aria-label="Seções"><a href="#parede">Parede</a><a href="#quem">Quem tatua</a><a href="#info">Info</a></nav>
+		</div>
+		<h1 class="cut anton" aria-label="Porão 77"><span>Porão</span><span>77</span></h1>
+		<div class="lede">
+			<!-- TROCAR: apresentação curta do estúdio -->
+			<p>Estúdio de tatuagem na Tijuca com quatro tatuadores. Cada um tem seu estilo e sua própria agenda.</p>
+			<p class="note scrawl">loja B,<br>no <u>subsolo</u></p>
+		</div>
+	</header>
+
+	<main class="wrap">
+		<!-- TROCAR: data e regras do próximo flash day (ou apague o bloco) -->
+		<aside class="poster" aria-label="Próximo flash day">
+			<span class="date anton">14.12</span>
+			<div>
+				<h2 class="anton">Flash day de fim de ano</h2>
+				<p>40 desenhos a R$ 150 cada, por ordem de chegada, a partir das 13h. Os desenhos serão divulgados no Instagram na véspera.</p>
+			</div>
+			<a href="https://instagram.com/" target="_blank" rel="noopener">Ver no Insta</a>
+		</aside>
+
+		<section id="parede">
+			<div class="label"><h2 class="anton">Parede</h2><small>Trabalhos recentes</small></div>
+			<!-- TROCAR: fotos reais, com legenda curta (desenho, tatuador e local do corpo) -->
+			<div class="wall">
+				<figure><img class="ph" src="https://images.unsplash.com/photo-1568515045052-f9a854d70bfd?w=800&q=80&auto=format&fit=crop" alt="Tatuagem sendo feita no braço" loading="lazy"><figcaption>braço · Dani</figcaption></figure>
+				<figure class="hot"><img class="ph" src="https://images.unsplash.com/photo-1626215549618-f2f2aaff7d87?w=800&q=80&auto=format&fit=crop" alt="Mão com tatuagem floral" loading="lazy"><figcaption>mão · Bia</figcaption></figure>
+				<figure><img class="ph" src="https://images.unsplash.com/photo-1597852075234-fd721ac361d3?w=800&q=80&auto=format&fit=crop" alt="Tatuador trabalhando em um braço fechado" loading="lazy"><figcaption>fechamento · Téo</figcaption></figure>
+				<figure class="hot"><img class="ph" src="https://images.unsplash.com/photo-1586243287039-23f4c8e2e7ab?w=800&q=80&auto=format&fit=crop" alt="Tatuagem grande nas costas" loading="lazy"><figcaption>costas · Dani</figcaption></figure>
+				<figure><img class="ph" src="https://images.unsplash.com/photo-1643513456892-437e82e06f4a?w=800&q=80&auto=format&fit=crop" alt="Sessão de tatuagem com luva roxa" loading="lazy"><figcaption>sessão · Gu</figcaption></figure>
+				<figure><img class="ph" src="https://images.unsplash.com/photo-1516008684536-605574d804ce?w=800&q=80&auto=format&fit=crop" alt="Letreiro de neon escrito tattoo" loading="lazy"><figcaption>aberto até 21h</figcaption></figure>
+			</div>
+		</section>
+
+		<section id="quem">
+			<div class="label"><h2 class="anton">Quem tatua</h2><small>Agende direto com o tatuador</small></div>
+			<!-- TROCAR: nomes, estilos e o WhatsApp/Insta de cada um -->
+			<ul class="crew">
+				<li><div class="face"><img src="https://images.unsplash.com/photo-1712432321375-226f466fff85?w=600&q=80&auto=format&fit=crop" alt="Mãos da Dani tatuando" loading="lazy"></div><span class="name anton">Dani</span><p>Blackwork e ornamental. Peças grandes, como costas e pernas.</p><a href="https://wa.me/5521900000000?text=Oi%20Dani!%20Gostaria%20de%20fazer%20um%20or%C3%A7amento." target="_blank" rel="noopener">Falar com a Dani</a></li>
+				<li><div class="face"><img src="https://images.unsplash.com/photo-1775135981378-4e7c1767436d?w=600&q=80&auto=format&fit=crop" alt="Téo tatuando um cliente" loading="lazy"></div><span class="name anton">Téo</span><p>Neo tradicional colorido, com animais e plantas.</p><a href="https://wa.me/5521900000000?text=Oi%20T%C3%A9o!%20Gostaria%20de%20fazer%20um%20or%C3%A7amento." target="_blank" rel="noopener">Falar com o Téo</a></li>
+				<li><div class="face"><img src="https://images.unsplash.com/photo-1565058379802-bbe93b2f703a?w=600&q=80&auto=format&fit=crop" alt="Mãos da Bia tatuando" loading="lazy"></div><span class="name anton">Bia</span><p>Desenhos pequenos, com traço solto.</p><a href="https://wa.me/5521900000000?text=Oi%20Bia!%20Gostaria%20de%20fazer%20um%20or%C3%A7amento." target="_blank" rel="noopener">Falar com a Bia</a></li>
+				<li><div class="face"><img src="https://images.unsplash.com/photo-1482329033286-79a3d24413b4?w=600&q=80&auto=format&fit=crop" alt="Gu tatuando um braço" loading="lazy"></div><span class="name anton">Gu</span><p>Old school e lettering. Também faz cobertura de tatuagens antigas.</p><a href="https://wa.me/5521900000000?text=Oi%20Gu!%20Gostaria%20de%20fazer%20um%20or%C3%A7amento." target="_blank" rel="noopener">Falar com o Gu</a></li>
+			</ul>
+		</section>
+
+		<section id="info">
+			<div class="label"><h2 class="anton">Info</h2></div>
+			<!-- TROCAR: regras, horário, endereço e mapa (parâmetro q=) -->
+			<div class="info">
+				<div>
+					<h3>Agendamento</h3>
+					<ul>
+						<li>Pelo WhatsApp de cada tatuador</li>
+						<li>Sinal de R$ 80 via Pix para confirmar</li>
+						<li>O sinal é descontado do valor final</li>
+						<li>Somente maiores de 18 anos, com documento</li>
+					</ul>
+				</div>
+				<div>
+					<h3>Horário</h3>
+					<ul>
+						<li>Terça a sábado, 13h às 21h</li>
+						<li>Domingo, apenas em dia de flash day</li>
+						<li>Pix, débito e crédito</li>
+					</ul>
+				</div>
+				<iframe title="Mapa" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Rua+Conde+de+Bonfim,+Tijuca,+Rio+de+Janeiro&output=embed"></iframe>
+			</div>
+		</section>
+	</main>
+
+	<footer>
+		<div class="wrap">
+			<span>Porão 77 · Rua Conde de Bonfim, 00, loja B (subsolo) · Tijuca, RJ</span>
+			<span>(21) 90000-0000</span>
+		</div>
+	</footer>
+
+	<a class="whats" href="https://wa.me/5521900000000?text=Ol%C3%A1!%20Gostaria%20de%20fazer%20um%20or%C3%A7amento." target="_blank" rel="noopener">WhatsApp</a>
+	<script>
+		/* TROCAR nada aqui: só faz os blocos aparecerem suavemente ao rolar */
+		(() => {
+			if (matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
+			const els = document.querySelectorAll('.lede > *, .poster, .label, .wall figure, .crew li, .info > *');
+			const io = new IntersectionObserver((entries) => {
+				for (const e of entries) if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+			}, { rootMargin: '0px 0px -8% 0px' });
+			els.forEach((el) => {
+				const i = [...el.parentElement.children].indexOf(el) % 6;
+				el.style.transitionDelay = (i * 90) + 'ms';
+				el.classList.add('reveal');
+				io.observe(el);
+			});
+		})();
+	</script>
+
+	<!-- etiqueta de demonstração -->
+	<a id="demo-tag" href="../" style="position:fixed;left:12px;bottom:12px;z-index:50;background:#151413;color:#f2efe9;font:600 13px/1.2 system-ui,sans-serif;padding:9px 12px;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.3)">Esboço de demonstração · ver os 3</a>
+	<script>if (self !== top) document.getElementById('demo-tag').remove();</script>
+</body>
+</html>
