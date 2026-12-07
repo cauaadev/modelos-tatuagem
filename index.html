@@ -27,9 +27,9 @@
 		.top .lead { display: grid; grid-template-columns: 1.3fr 1fr; gap: 48px; margin-top: 36px; align-items: start; }
 		.top p { color: #cfc9bf; font-size: 19px; max-width: 560px; }
 		.top ul { list-style: none; border-top: 1px solid #34312d; }
-		.top li { padding: 12px 0; border-bottom: 1px solid #34312d; display: flex; justify-content: space-between; gap: 16px; font-size: 16px; }
+		.top li { padding: 12px 0; border-bottom: 1px solid #34312d; display: grid; grid-template-columns: 150px 1fr; gap: 16px; font-size: 16px; line-height: 1.45; }
 		.top li b { font-weight: 600; color: var(--paper); }
-		.top li span { color: #a9a39a; text-align: right; }
+		.top li span { color: #a9a39a; }
 
 		/* cada modelo é uma faixa com as cores dele */
 		.model { padding-block: clamp(56px, 8vw, 104px); }
@@ -105,6 +105,7 @@
 		}
 		@media (max-width: 600px) {
 			.top h1 { margin-top: 36px; }
+			.top li { grid-template-columns: 1fr; gap: 2px; }
 			.phone { width: 34%; border-width: 4px; border-radius: 18px; }
 			.screen .bar { height: 22px; }
 		}
@@ -118,9 +119,12 @@
 			<div class="lead">
 				<p>Estes modelos não são pacotes prontos. São esboços, para mostrar até onde dá para chegar. O site do seu estúdio é feito junto com você: pode partir de um deles, misturar ideias dos três ou seguir outro caminho, com as suas fotos, os seus tatuadores, os seus preços e o seu WhatsApp.</p>
 				<ul>
-					<li><b>Os três mostram</b><span>WhatsApp em um toque, mapa, Google</span></li>
-					<li><b>Funcionam em</b><span>celular e computador</span></li>
-					<li><b>Fotos dos esboços</b><span>ilustrativas, do banco Unsplash</span></li>
+					<li><b>WhatsApp</b><span>Cada botão abre a conversa com a mensagem já escrita: o desenho do flash, o tatuador escolhido ou o pedido de orçamento.</span></li>
+					<li><b>Google Maps</b><span>O mapa com o endereço aparece no próprio site e abre no Google Maps para traçar a rota.</span></li>
+					<li><b>Busca do Google</b><span>Endereço, horário e telefone ficam organizados do jeito que o Google lê, o que ajuda o estúdio a aparecer em quem procura tatuagem no bairro.</span></li>
+					<li><b>Instagram</b><span>O site leva para o perfil do estúdio, onde ficam os trabalhos mais recentes.</span></li>
+					<li><b>Link no WhatsApp</b><span>Quando alguém compartilha o site, aparece uma prévia com a foto e o nome do estúdio.</span></li>
+					<li><b>Celular e computador</b><span>O site se ajusta a qualquer tela, sem precisar de zoom.</span></li>
 				</ul>
 			</div>
 		</div>
